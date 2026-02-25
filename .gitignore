@@ -1,0 +1,32 @@
+# Scala
+*.class
+*.log
+
+# scala-cli
+.scala-build/
+
+# sbt
+dist/*
+target/
+lib_managed/
+src_managed/
+project/boot/
+project/plugins/project/
+project/target/
+project/.bloop/
+.history
+.cache
+.lib/
+
+# IDE
+.idea/
+.idea_modules/
+*.iml
+*.iws
+.bsp/
+.metals/
+.bloop/
+.vscode/
+
+# OS
+.DS_Store
